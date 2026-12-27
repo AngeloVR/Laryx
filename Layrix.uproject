@@ -1,0 +1,17 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "",
+	"Description": "Schnelle Planung, Visualisierung und Praesentation von Fabriklayouts und Industrieanlagen.",
+	"Modules": [
+		{
+			"Name": "Layrix",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine",
+				"CoreUObject"
+			]
+		}
+	]
+}
